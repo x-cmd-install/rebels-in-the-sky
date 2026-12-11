@@ -14,14 +14,14 @@ x install rebels-in-the-sky
 
 ## Code insight
 
-Total: **57,841** lines of code across **143** files in the top 5 languages.
+Total: **57,843** lines of code across **143** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 55,325 | 1,106 | 6,525 | 134 |
+| Rust | 55,324 | 1,106 | 6,525 | 134 |
 | Json | 2,039 | 0 | 0 | 4 |
 | Python | 386 | 14 | 78 | 3 |
-| Toml | 91 | 3 | 7 | 1 |
+| Toml | 94 | 3 | 7 | 1 |
 | Markdown | 0 | 68 | 54 | 1 |
 
 ## Source
@@ -32,46 +32,36 @@ Total: **57,841** lines of code across **143** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.8.1` (2026-09-05)
-- **Last commit**: 2026-12-09
-- **Assets in release**: 4
+- **Latest**: `v1.9.00.57.1,` (2026-12-11)
+- **Last commit**: 2026-12-11
+- **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 772 · **Forks**: 28 · **Open issues**: 22 · **Contributors**: 8
+- **Stars**: 773 · **Forks**: 28 · **Open issues**: 22 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 61 · **Merged PRs**: 36 · **Open PRs**: 2 · **Closed issues**: 19 · **Open issues**: 3 · **Commits**: 236
+- **Releases**: 63 · **Merged PRs**: 37 · **Open PRs**: 2 · **Closed issues**: 19 · **Open issues**: 3 · **Commits**: 237
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 1 | 3 |
-| last60d | 2026-10-11 | 0 | 3 | 0 | 0 | 1 | 8 |
-| 90d | 2026-09-11 | 0 | 4 | 0 | 0 | 2 | 14 |
-| last180d | 2026-06-13 | 4 | 16 | 1 | 1 | 2 | 99 |
-| 360d | 2025-12-15 | 22 | 29 | 2 | 1 | 3 | 127 |
-| last720d | 2024-12-20 | 34 | 30 | 2 | 2 | 3 | 148 |
+| 30d | 2026-11-11 | 2 | 1 | 0 | 0 | 1 | 4 |
+| last60d | 2026-10-12 | 2 | 4 | 0 | 0 | 1 | 9 |
+| 90d | 2026-09-12 | 2 | 5 | 0 | 0 | 2 | 15 |
+| last180d | 2026-06-14 | 6 | 17 | 1 | 1 | 2 | 100 |
+| 360d | 2025-12-16 | 24 | 30 | 2 | 1 | 3 | 128 |
+| last720d | 2024-12-21 | 36 | 31 | 2 | 2 | 3 | 149 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [rebels-v1.8.1-aarch64-apple-darwin.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.8.1/rebels-v1.8.1-aarch64-apple-darwin.tar.gz) | 8.0 MiB | `native/darwin/arm64` |
-| [rebels-v1.8.1-x86_64-apple-darwin.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.8.1/rebels-v1.8.1-x86_64-apple-darwin.tar.gz) | 8.6 MiB | `native/darwin/x64` |
-| [rebels-v1.8.1-x86_64-pc-windows-gnu.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.8.1/rebels-v1.8.1-x86_64-pc-windows-gnu.tar.gz) | 8.8 MiB | `native/win/x64` |
-| [rebels-v1.8.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.8.1/rebels-v1.8.1-x86_64-unknown-linux-gnu.tar.gz) | 9.3 MiB | `native/linux/x64/glibc` |
-
-## Distribution status
-
-Reported by **11** distros on [repology.org](https://repology.org/project/rebels-in-the-sky). **7** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.8.1` | ✅ latest |
-| Nix unstable | `1.8.1` | ✅ latest |
+| [rebels-v1.9.0-aarch64-apple-darwin.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.9.0/rebels-v1.9.0-aarch64-apple-darwin.tar.gz) | 8.2 MiB | `native/darwin/arm64` |
+| [rebels-v1.9.0-x86_64-apple-darwin.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.9.0/rebels-v1.9.0-x86_64-apple-darwin.tar.gz) | 8.8 MiB | `native/darwin/x64` |
+| [rebels-v1.9.0-x86_64-pc-windows-gnu.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.9.0/rebels-v1.9.0-x86_64-pc-windows-gnu.tar.gz) | 9.0 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -82,4 +72,4 @@ Install metadata for rebels-in-the-sky lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:49:46Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:20:11Z._

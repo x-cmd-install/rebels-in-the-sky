@@ -14,14 +14,14 @@ x install rebels-in-the-sky
 
 ## 代码洞察
 
-合计: **57,841** 行代码（覆盖前 5 种语言、共 **143** 个文件）。
+合计: **57,843** 行代码（覆盖前 5 种语言、共 **143** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 55,325 | 1,106 | 6,525 | 134 |
+| Rust | 55,324 | 1,106 | 6,525 | 134 |
 | Json | 2,039 | 0 | 0 | 4 |
 | Python | 386 | 14 | 78 | 3 |
-| Toml | 91 | 3 | 7 | 1 |
+| Toml | 94 | 3 | 7 | 1 |
 | Markdown | 0 | 68 | 54 | 1 |
 
 ## 源代码
@@ -32,46 +32,36 @@ x install rebels-in-the-sky
 
 ## 发布
 
-- **最新版本**: `v1.8.1` (2026-09-05)
-- **最近提交**: 2026-12-09
-- **Release 含资产**: 4 个
+- **最新版本**: `v1.9.00.57.1,` (2026-12-11)
+- **最近提交**: 2026-12-11
+- **Release 含资产**: 3 个
 
 ## 流行度
 
-- **Star**: 772 · **Fork**: 28 · **开放 issue**: 22 · **贡献者**: 8
+- **Star**: 773 · **Fork**: 28 · **开放 issue**: 22 · **贡献者**: 8
 
 ## 累计统计
 
-- **发布数**: 61 · **已合并 PR**: 36 · **开放 PR**: 2 · **已关闭 issue**: 19 · **开放 issue**: 3 · **提交数**: 236
+- **发布数**: 63 · **已合并 PR**: 37 · **开放 PR**: 2 · **已关闭 issue**: 19 · **开放 issue**: 3 · **提交数**: 237
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 1 | 3 |
-| last60d | 2026-10-11 | 0 | 3 | 0 | 0 | 1 | 8 |
-| 90d | 2026-09-11 | 0 | 4 | 0 | 0 | 2 | 14 |
-| last180d | 2026-06-13 | 4 | 16 | 1 | 1 | 2 | 99 |
-| 360d | 2025-12-15 | 22 | 29 | 2 | 1 | 3 | 127 |
-| last720d | 2024-12-20 | 34 | 30 | 2 | 2 | 3 | 148 |
+| 30d | 2026-11-11 | 2 | 1 | 0 | 0 | 1 | 4 |
+| last60d | 2026-10-12 | 2 | 4 | 0 | 0 | 1 | 9 |
+| 90d | 2026-09-12 | 2 | 5 | 0 | 0 | 2 | 15 |
+| last180d | 2026-06-14 | 6 | 17 | 1 | 1 | 2 | 100 |
+| 360d | 2025-12-16 | 24 | 30 | 2 | 1 | 3 | 128 |
+| last720d | 2024-12-21 | 36 | 31 | 2 | 2 | 3 | 149 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [rebels-v1.8.1-aarch64-apple-darwin.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.8.1/rebels-v1.8.1-aarch64-apple-darwin.tar.gz) | 8.0 MiB | `native/darwin/arm64` |
-| [rebels-v1.8.1-x86_64-apple-darwin.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.8.1/rebels-v1.8.1-x86_64-apple-darwin.tar.gz) | 8.6 MiB | `native/darwin/x64` |
-| [rebels-v1.8.1-x86_64-pc-windows-gnu.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.8.1/rebels-v1.8.1-x86_64-pc-windows-gnu.tar.gz) | 8.8 MiB | `native/win/x64` |
-| [rebels-v1.8.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.8.1/rebels-v1.8.1-x86_64-unknown-linux-gnu.tar.gz) | 9.3 MiB | `native/linux/x64/glibc` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/rebels-in-the-sky) 上共有 **11** 个发行版报告此项目。**7** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `1.8.1` | ✅ latest |
-| Nix unstable | `1.8.1` | ✅ latest |
+| [rebels-v1.9.0-aarch64-apple-darwin.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.9.0/rebels-v1.9.0-aarch64-apple-darwin.tar.gz) | 8.2 MiB | `native/darwin/arm64` |
+| [rebels-v1.9.0-x86_64-apple-darwin.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.9.0/rebels-v1.9.0-x86_64-apple-darwin.tar.gz) | 8.8 MiB | `native/darwin/x64` |
+| [rebels-v1.9.0-x86_64-pc-windows-gnu.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.9.0/rebels-v1.9.0-x86_64-pc-windows-gnu.tar.gz) | 9.0 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -82,4 +72,4 @@ rebels-in-the-sky 的安装元数据由 [x-cmd/install](https://github.com/x-cmd
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T14:49:46Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:20:12Z._
