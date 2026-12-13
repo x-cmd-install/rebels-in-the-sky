@@ -32,28 +32,28 @@ Total: **57,843** lines of code across **143** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.9.00.57.1,` (2026-12-11)
-- **Last commit**: 2026-12-11
-- **Assets in release**: 3
+- **Latest**: `v1.9.0` (2026-12-11)
+- **Last commit**: 2026-12-13
+- **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 773 · **Forks**: 28 · **Open issues**: 22 · **Contributors**: 8
+- **Stars**: 774 · **Forks**: 28 · **Open issues**: 22 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 37 · **Open PRs**: 2 · **Closed issues**: 19 · **Open issues**: 3 · **Commits**: 237
+- **Releases**: 62 · **Merged PRs**: 38 · **Open PRs**: 2 · **Closed issues**: 19 · **Open issues**: 3 · **Commits**: 238
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 1 | 0 | 0 | 1 | 4 |
-| last60d | 2026-10-13 | 2 | 4 | 0 | 0 | 1 | 9 |
-| 90d | 2026-09-13 | 2 | 5 | 0 | 0 | 2 | 15 |
-| last180d | 2026-06-15 | 6 | 16 | 0 | 1 | 2 | 100 |
-| 360d | 2025-12-17 | 23 | 30 | 2 | 1 | 3 | 128 |
-| last720d | 2024-12-22 | 36 | 31 | 2 | 2 | 3 | 149 |
+| 30d | 2026-11-13 | 1 | 2 | 0 | 0 | 1 | 4 |
+| last60d | 2026-10-14 | 1 | 5 | 0 | 0 | 1 | 9 |
+| 90d | 2026-09-14 | 1 | 6 | 0 | 0 | 2 | 16 |
+| last180d | 2026-06-16 | 5 | 17 | 0 | 1 | 2 | 97 |
+| 360d | 2025-12-18 | 22 | 31 | 2 | 1 | 3 | 128 |
+| last720d | 2024-12-23 | 35 | 32 | 2 | 2 | 3 | 150 |
 
 ## Release assets
 
@@ -62,6 +62,7 @@ Total: **57,843** lines of code across **143** files in the top 5 languages.
 | [rebels-v1.9.0-aarch64-apple-darwin.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.9.0/rebels-v1.9.0-aarch64-apple-darwin.tar.gz) | 8.2 MiB | `native/darwin/arm64` |
 | [rebels-v1.9.0-x86_64-apple-darwin.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.9.0/rebels-v1.9.0-x86_64-apple-darwin.tar.gz) | 8.8 MiB | `native/darwin/x64` |
 | [rebels-v1.9.0-x86_64-pc-windows-gnu.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.9.0/rebels-v1.9.0-x86_64-pc-windows-gnu.tar.gz) | 9.0 MiB | `native/win/x64` |
+| [rebels-v1.9.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/ricott1/rebels-in-the-sky/releases/download/v1.9.0/rebels-v1.9.0-x86_64-unknown-linux-gnu.tar.gz) | 9.5 MiB | `native/linux/x64/glibc` |
 
 ## Improve this data
 
@@ -72,4 +73,4 @@ Install metadata for rebels-in-the-sky lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:14:43Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:38:34Z._
