@@ -38,7 +38,7 @@ Total: **57,843** lines of code across **143** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 774 · **Forks**: 28 · **Open issues**: 23 · **Contributors**: 8
+- **Stars**: 775 · **Forks**: 28 · **Open issues**: 23 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **57,843** lines of code across **143** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 2 | 0 | 0 | 1 | 4 |
-| last60d | 2026-10-21 | 1 | 3 | 0 | 0 | 2 | 6 |
-| 90d | 2026-09-21 | 1 | 6 | 0 | 0 | 2 | 15 |
-| last180d | 2026-06-23 | 4 | 13 | 0 | 1 | 3 | 97 |
-| 360d | 2025-12-25 | 22 | 31 | 2 | 1 | 4 | 126 |
-| last720d | 2024-12-30 | 34 | 32 | 2 | 2 | 4 | 149 |
+| 30d | 2026-11-21 | 1 | 2 | 0 | 0 | 1 | 4 |
+| last60d | 2026-10-22 | 1 | 3 | 0 | 0 | 2 | 6 |
+| 90d | 2026-09-22 | 1 | 6 | 0 | 0 | 2 | 15 |
+| last180d | 2026-06-24 | 4 | 12 | 0 | 1 | 3 | 97 |
+| 360d | 2025-12-26 | 22 | 31 | 2 | 1 | 4 | 126 |
+| last720d | 2024-12-31 | 34 | 32 | 2 | 2 | 4 | 149 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for rebels-in-the-sky lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:00:35Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:39:31Z._
