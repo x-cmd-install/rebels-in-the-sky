@@ -48,12 +48,12 @@ Total: **57,843** lines of code across **143** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 2 | 2 | 0 | 1 | 4 |
-| last60d | 2026-10-25 | 1 | 2 | 2 | 0 | 2 | 6 |
-| 90d | 2026-09-25 | 1 | 5 | 2 | 0 | 2 | 15 |
-| last180d | 2026-06-27 | 4 | 12 | 2 | 1 | 3 | 97 |
-| 360d | 2025-12-29 | 22 | 31 | 4 | 1 | 4 | 126 |
-| last720d | 2025-01-03 | 34 | 32 | 4 | 2 | 4 | 149 |
+| 30d | 2026-11-25 | 1 | 2 | 2 | 0 | 1 | 4 |
+| last60d | 2026-10-26 | 1 | 2 | 2 | 0 | 2 | 6 |
+| 90d | 2026-09-26 | 1 | 5 | 2 | 0 | 2 | 15 |
+| last180d | 2026-06-28 | 4 | 12 | 2 | 1 | 3 | 97 |
+| 360d | 2025-12-30 | 20 | 31 | 4 | 1 | 4 | 126 |
+| last720d | 2025-01-04 | 34 | 32 | 4 | 2 | 4 | 149 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for rebels-in-the-sky lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:07:36Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:01:43Z._
