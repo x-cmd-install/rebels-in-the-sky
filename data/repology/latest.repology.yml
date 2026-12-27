@@ -123,3 +123,15 @@
     - marcin@serwin.dev
   licenses:
     - GPL-3.0-only
+- repo: vaur
+  srcname: rebels-in-the-sky-git
+  binname: rebels-in-the-sky-git
+  visiblename: rebels-in-the-sky-git
+  version: 1.0.9.r0.g201d183
+  origversion: 1.0.9.r0.g201d183-1
+  status: rolling
+  summary: P2P terminal game about spacepirates playing basketball across the galaxy (git)
+  maintainers:
+    - orhun@aur
+  licenses:
+    - GPL3
